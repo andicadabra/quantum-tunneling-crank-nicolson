@@ -37,4 +37,4 @@ python quantum_tunneling.py   # writes quantum_tunneling.mp4 (needs ffmpeg)
 
 ## Author
 
-Andreas Rössler – MSc Physics, University of Vienna
+Andreas Rössler – MSc Physics student, University of Vienna
